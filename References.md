@@ -9,6 +9,6 @@
 
 # Data Structures
 
-## Datastructure Web References
+## Web References
 - [List of Data Structures](http://en.wikipedia.org/wiki/List_of_data_structures)
 - [Open Data Structures](http://opendatastructures.org)
